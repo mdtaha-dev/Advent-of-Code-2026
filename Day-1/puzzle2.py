@@ -1,4 +1,3 @@
-
 with open("input.txt") as f:
     lines = f.read().splitlines()
     
@@ -19,7 +18,7 @@ def sortedFunc(hash_map):
     while hash_map:
         min_key = min(hash_map, key=hash_map.get)
         sortedDict[min_key] = hash_map.pop(min_key)
-        revSortedDict = list(sortedDict)[-3:]
+        revSortedDict = list(sortedDict)[:3]
     return revSortedDict
 
 top_three = sortedFunc(hash_map)
