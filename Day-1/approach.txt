@@ -1,0 +1,15 @@
+>First puzzle:
+1. A huge list of numbers were provided as input
+2. Our task was to find the most recurring items from the list and multiply them
+3. Simple approach was 
+    -> fetch the list 
+    -> make a hash map 
+    -> check if item from list exists in hash map 
+    -> sort the hash map and multiply the top 3 largest elements
+    -> multiply the 3 elements
+
+>Second puzzle:
+1. Same as first puzzle but the product of smallest 3 items was required
+2. Approach
+    -> reverse the sorted hash map
+    -> mulitply the smallest 3 elements
